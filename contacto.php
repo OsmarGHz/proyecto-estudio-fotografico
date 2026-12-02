@@ -23,7 +23,7 @@ $titulo = 'Contáctanos';
 require 'includes/header.php';
 ?>
 <h1>Contáctanos</h1>
-<?php if ($ok): ?><p class="alerta ok">¡Gracias! Recibimos tu mensaje y te responderemos pronto.</p><?php endif; ?>
+<?php if ($ok): ?><p class="alerta ok">¡Gracias! Recibimos tu mensaje y te responderemos en breve.</p><?php endif; ?>
 <div id="errores" class="alerta error" <?= $errores ? '' : 'hidden' ?>><?php foreach ($errores as $m): ?><p><?= e($m) ?></p><?php endforeach; ?></div>
 <div class="dos-col">
 <section>
