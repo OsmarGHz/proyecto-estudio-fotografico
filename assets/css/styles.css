@@ -1,5 +1,4 @@
-/* Paleta (Figma): fondo #FAFAFA · tarjetas #FFFFFF · borde #E5E5E5 · header/footer/texto #1C1917
-   texto secundario #57534E · botones ámbar #B45309 / hover #92400E · alertas #15803D / #B91C1C / #1D4ED8 */
+
 :root{--fondo:#FAFAFA;--tarjeta:#FFFFFF;--borde:#E5E5E5;--oscuro:#1C1917;--sec:#57534E;--ambar:#B45309;--ambar-h:#92400E;--ok:#15803D;--error:#B91C1C;--info:#1D4ED8}
 *,*::before,*::after{box-sizing:border-box}
 html,body,h1,h2,h3,p,ul,figure{margin:0;padding:0}
@@ -71,7 +70,6 @@ th{background:var(--oscuro);color:#fff}tbody tr:last-child td{border-bottom:0}tb
  .hero{padding:2.2rem 1rem}.hero h1{font-size:1.7rem}
 }
 @media (max-width:480px){h1{font-size:1.5rem}.btn{width:100%;text-align:center}.galeria{grid-template-columns:repeat(2,1fr)}.galeria img{height:120px}}
-/* Clases extra de header.php / footer.php del compañero */
 .nav-user{display:flex;align-items:center;gap:.6rem;color:#fff;font-size:.95rem;list-style:none}
 .nav-user a{color:#fff;text-decoration:none}.nav-user a:hover{color:#E5E5E5;text-decoration:underline}
 .footer-inner{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.8rem}
@@ -79,7 +77,6 @@ th{background:var(--oscuro);color:#fff}tbody tr:last-child td{border-bottom:0}tb
 .footer-links a{color:#fff;text-decoration:none}.footer-links a:hover{text-decoration:underline}
 .footer-copy{font-size:.85rem;color:#E5E5E5;margin:0}
 @media (max-width:768px){.nav-user{flex-direction:column;align-items:flex-start;padding:.5rem .7rem}.footer-inner{flex-direction:column;text-align:center}}
-/* Ajustes para el header.php / footer.php del compañero (sin editar sus archivos) */
 body{font-family:"Inter","Segoe UI",system-ui,Arial,sans-serif}
 h1,h2,h3,.brand{font-family:"Playfair Display",Georgia,serif;font-weight:600}
 .navbar.container{padding-top:.7rem;padding-bottom:.7rem}
