@@ -3,6 +3,8 @@
         session_start();
     }
 
+    require_once __DIR__ . '/../config/db.php';
+
     function estaLogueado(): bool {
         return isset($_SESSION['usuario_id']);
     }

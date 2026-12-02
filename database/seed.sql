@@ -1,11 +1,11 @@
 USE estudio_fotografico;
 
-INSERT INTO servicios (nombre, descripcion, duracion_texto, fotos_incluidas, precio, activo) VALUES
-('Retrato de estudio', 'Sesión individual o de pareja, 1 hora, 15 fotos editadas.', '1 hora', 15, 800.00, 1),
-('Sesión familiar', 'Hasta 6 personas, 1.5 horas, 25 fotos editadas.', '1.5 horas', 25, 1500.00, 1),
-('Boda / evento', 'Cobertura de 6 horas y galería digital.', '6 horas', 100, 6000.00, 1),
-('Fotografía de producto', 'Fondo blanco o ambientado, 20 fotos.', '1 hora', 20, 1200.00, 1),
-('XV años', 'Sesión previa y cobertura del evento.', '5 horas', 80, 3500.00, 1);
+INSERT INTO servicios (nombre, descripcion, duracion_texto, fotos_incluidas, precio, destacado, activo) VALUES
+('Retrato de estudio', 'Sesión individual o de pareja, 1 hora, 15 fotos editadas.', '1 hora', 15, 800.00, 1, 1),
+('Sesión familiar', 'Hasta 6 personas, 1.5 horas, 25 fotos editadas.', '1.5 horas', 25, 1500.00, 1, 1),
+('Boda / evento', 'Cobertura de 6 horas y galería digital.', '6 horas', 100, 6000.00, 1, 1),
+('Fotografía de producto', 'Fondo blanco o ambientado, 20 fotos.', '1 hora', 20, 1200.00, 0, 1),
+('XV años', 'Sesión previa y cobertura del evento.', '5 horas', 80, 3500.00, 0, 1);
 
 -- Contraseñas de prueba: admin123 (admin) y cliente123 (cliente)
 INSERT INTO usuarios (nombre, correo, telefono, password_hash, rol) VALUES

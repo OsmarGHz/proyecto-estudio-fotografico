@@ -21,6 +21,7 @@ CREATE TABLE IF NOT EXISTS servicios (
     duracion_texto VARCHAR(50) NOT NULL,
     fotos_incluidas INT NOT NULL,
     precio DECIMAL(10,2) NOT NULL,
+    destacado TINYINT(1) NOT NULL DEFAULT 0,
     activo TINYINT(1) NOT NULL DEFAULT 1
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
@@ -42,7 +43,7 @@ CREATE TABLE IF NOT EXISTS mensajes_contacto (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nombre VARCHAR(100) NOT NULL,
     correo VARCHAR(120) NOT NULL,
-    telefono VARCHAR(20) NOT NULL,
+    telefono VARCHAR(20) NULL,
     asunto VARCHAR(100) NOT NULL,
     mensaje TEXT NOT NULL,
     creado_en TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
