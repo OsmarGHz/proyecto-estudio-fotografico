@@ -30,6 +30,7 @@ try {
 $pendientes = count(array_filter($reservas, fn($r) => $r['estado'] === 'pendiente'));
 
 $titulo = 'Panel de administración';
+$extraJs = 'assets/js/reservas.js';
 require __DIR__ . '/includes/header.php';
 ?>
 <h1>Panel de administración</h1>

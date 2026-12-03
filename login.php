@@ -18,7 +18,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST'){
     $pass = $_POST['pass'] ?? '';
 
     if(!hash_equals($_SESSION['csrf'], $_POST['csrf'] ?? '')){
-        $errores[] = 'Lo sentimos, inválida, recarga la página.';
+        $errores[] = 'Lo sentimos, sesión inválida, recarga la página.';
     }
     if (!filter_var($correo, FILTER_VALIDATE_EMAIL)) {
         $errores[] = 'Escribe un correo electrónico válido.';
