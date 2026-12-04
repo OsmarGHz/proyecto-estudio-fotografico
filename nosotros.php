@@ -1,7 +1,7 @@
 <?php
 $titulo = 'Quiénes somos';
 require 'includes/header.php';
-$equipo = [['Ana López', 'Fotógrafa principal'], ['Carlos Ruiz', 'Edición y retoque'], ['Marta Díaz', 'Atención a clientes']];
+$equipo = [['Ana López', '(Personaje ficticio) Fotógrafa principal'], ['Osmar Javier Hernandez Prado', 'Programador, Edición y retoque'], ['Angel Ulises Palacios Campos', 'Atención a clientes']];
 ?>
 <h1>Quiénes somos</h1>
 <section class="tarjeta"><h2>Nuestra historia</h2><p>Somos un estudio fotográfico con más de 10 años de experiencia, dedicado a transformar momentos en recuerdos duraderos.</p></section>

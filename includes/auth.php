@@ -19,7 +19,7 @@
 
     function requireLogin(): void {
         if(!estaLogueado()) {
-            setFlash('error', 'Lo sentimos, debes iniciar sesión para continuar.');
+            setFlash('info', 'Inicia sesión o crea una cuenta para reservar tu sesión.');
             header('Location: login.php');
             exit;
         }
